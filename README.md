@@ -20,6 +20,24 @@ For lack of a shorter name for pairing time-crystal readouts with near-field gra
 
 ---
 
+## Visual Overview
+
+![The 50-Meter Solid-Rock Link Budget](outputs/figures/fig1_link_budget.png)
+
+![Physical Bottlenecks: Mass-Mismatch and Rotor Stress](outputs/figures/fig3_feasibility_pincer.png)
+
+---
+
+## Open Questions & Known Idealizations
+
+Three places where this simplified link-budget model makes optimistic assumptions that a real experimental build would have to solve:
+
+1. **High-$Q$ ringdown vs. modulation bandwidth:** At $f_0 = 3.0\text{ Hz}$, a bare quality factor of $Q = 10^6$ gives a mechanical linewidth of $f_0/Q = 3\ \mu\text{Hz}$ (energy/amplitude ringdown time $Q / (\pi f_0) \approx 29.5\text{ hours}$). Actually modulating symbols across an $8.33\text{ mHz}$ telemetry bandwidth ($\tau = 60\text{ s}$) requires active feedback broadening (cold damping) or integrating off-peak readout imprecision across the signal band rather than evaluating strictly on the undamped peak.
+2. **Macroscopic coupling to sub-mK $^{3}\text{He}$ magnons:** Bridging from Aalto's millimeter-scale surface waves to a macroscopic $1\text{ g}$ proof mass at $G_{\text{eff}}/(2\pi) \sim 10^6\text{–}10^7\text{ Hz/m}$ inside a $0.2\text{ mK}$ $^{3}\text{He-B}$ cell—without spoiling coherence or injecting mechanical heat—is a major open experimental leap.
+3. **Subsurface GGN heterogeneity:** Modeling $\text{CMRR} = 100\text{–}1000$ across a $\Delta x = 2\text{ m}$ gradiometer assumes roughly uniform background density waves. Real underground strata, voids, and local seismic scatterers degrade common-mode rejection faster than homogeneous models predict.
+
+---
+
 ## Repository Layout
 
 ```text
