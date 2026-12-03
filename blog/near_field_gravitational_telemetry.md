@@ -90,7 +90,7 @@ Even worse, Panel B shows what happens above $10\text{ Hz}$ for a fixed $1\text{
 Before anyone pitches this as "next-gen underground Wi-Fi," here are four sober concessions:
 
 1. **This is low-rate telemetry, never broadband comms.** At $1/r^4$ with multi-tonne rotors, you get bits per minute at tens of meters—not kilobits per second across kilometers.
-2. **A $50 software lock-in amplifier already does the FFT.** Narrowband filtering ($B = 1/(2\tau)$) is standard signal processing, not quantum magic. Any novel hardware readout only earns its keep if it lowers physical measurement noise, removes cycling dead-time, or enables coherent multi-sensor correlation.
+2. **A \$50 software lock-in amplifier already does the FFT.** Narrowband filtering ($B = 1/(2\tau)$) is standard signal processing, not quantum magic. Any novel hardware readout only earns its keep if it lowers physical measurement noise, removes cycling dead-time, or enables coherent multi-sensor correlation.
 3. **Cryo-pump rumble is a real nuisance.** Dilution refrigerators and pulse-tube cryocoolers vibrate near $1\text{–}3\text{ Hz}$. Real pods require decoupled cryo-busses, dead-quiet thermal buffers, and high-CMRR differential cancellation.
 4. **Faraday bunkers still need internal power.** Eliminating RF feedthroughs removes external antenna vulnerabilities for ultra-low-rate status/reset triggers or sub-kelvin cryostat sync pulses without wiring penetrations—it does not magically power a facility without batteries or hardened utilities.
 

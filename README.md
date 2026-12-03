@@ -91,7 +91,7 @@ All numbers below are computed directly by `scripts/run_analysis.py` and recorde
 
 ### Sub-mK $^{3}\text{He}$ Time-Crystal Optomechanical Readout ($\Delta f_{\text{TC}} = 0.5\text{ Hz}$, $N_m = 10^{12}$, $\eta = 10^{-3}$, Gradiometer $\text{CMRR}=100$)
 
-| Mode & Coupling $G_{\text{eff}} / (2\pi)$ | Readout ASD ($\text{m/s}^2/\sqrt{\text{Hz}}$) | Grad.\ Total ASD ($\text{m/s}^2/\sqrt{\text{Hz}}$) | 50 m SNR ($\tau=60\text{ s}$) | Capacity (bits/min) |
+| Mode & Coupling $G_{\text{eff}} / (2\pi)$ | Readout ASD ($\text{m/s}^2/\sqrt{\text{Hz}}$) | Grad. Total ASD ($\text{m/s}^2/\sqrt{\text{Hz}}$) | 50 m SNR ($\tau=60\text{ s}$) | Capacity (bits/min) |
 | :--- | :---: | :---: | :---: | :---: |
 | **Broadband ($f_0 = 1.0\text{ Hz}$)**, $10^{7}\text{ Hz/m}$ | $1.20 \times 10^{-9}$ | $1.70 \times 10^{-9}$ | $-74.91\text{ dB}$ | $2.33 \times 10^{-8}$ |
 | **Broadband ($f_0 = 1.0\text{ Hz}$)**, $10^{9}\text{ Hz/m}$ | $1.20 \times 10^{-11}$ | $1.70 \times 10^{-11}$ | $-34.91\text{ dB}$ | $2.33 \times 10^{-4}$ |
