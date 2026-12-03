@@ -1,0 +1,1177 @@
+{
+  "metadata": {
+    "project": "Time-Crystal Optomechanical Gravimetry (Stages 1 & 2)",
+    "author": "Maarten Harms",
+    "baseline_transmitter": {
+      "mass_kg": 1800.0,
+      "span_m": 5.0,
+      "carrier_freq_hz": 3.0,
+      "mode": "quadrupole",
+      "bar_cross_section_m2": 0.01
+    },
+    "material_yield_limits_mpa": {
+      "a36_steel": 250.0,
+      "ti6al4v": 880.0,
+      "cfrp": 1500.0
+    }
+  },
+  "uq_2026_reference": {
+    "published_mass_kg": 1800.0,
+    "published_wall_thickness_m": 0.7,
+    "published_rate_bits_per_min": 1.0,
+    "estimated_center_distance_m": 1.5,
+    "estimated_half_stroke_m": 1.0,
+    "estimated_axial_delta_g_m_s2": 4.6132761599999994e-07,
+    "note": "Axial dipole approximation for order-of-magnitude check; real shaft geometry is off-axis."
+  },
+  "kill_test_50m": {
+    "1.0_hz": {
+      "carrier_freq_hz": 1.0,
+      "dipole_delta_g_50m_m_s2": 9.659227768669793e-12,
+      "quadrupole_delta_g_50m_m_s2": 5.41563784291501e-13,
+      "quadrupole_to_dipole_ratio_50m": 0.05606698560811365,
+      "baselines": {
+        "exail_aqg": {
+          "name": "Exail AQG (Commercial Cold-Atom)",
+          "nyquist_freq_hz": 0.925,
+          "above_nyquist": true,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 5.000000009e-07,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 4.5643546540922224e-08,
+          "snr_linear": 1.7597479884016956e-11,
+          "snr_db": -107.5454952257395,
+          "capacity_bits_per_min": 1.2693897863905302e-11,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 13573778967580.957,
+          "tau_for_6db_min": 226229649459.68262,
+          "tau_for_6db_hr": 3770494157.661377
+        },
+        "lab_cold_atom": {
+          "name": "Lab Cold-Atom Gravimeter",
+          "nyquist_freq_hz": 1.0,
+          "above_nyquist": false,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1.0000044999898751e-08,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 9.128750370852154e-10,
+          "snr_linear": 4.399330392868435e-08,
+          "snr_db": -73.566134209712,
+          "capacity_bits_per_min": 3.1734459978231054e-08,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 5429560433.090248,
+          "tau_for_6db_min": 90492673.88483746,
+          "tau_for_6db_hr": 1508211.231413958
+        },
+        "gwr_iosg": {
+          "name": "GWR iOSG (Superconducting)",
+          "nyquist_freq_hz": null,
+          "above_nyquist": false,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 5.508175741568165e-10,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 5.02825350726605e-11,
+          "snr_linear": 1.4500230675154817e-05,
+          "snr_db": -48.38625088789164,
+          "capacity_bits_per_min": 1.045962960999192e-05,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 16473138.095752949,
+          "tau_for_6db_min": 274552.30159588245,
+          "tau_for_6db_hr": 4575.871693264708
+        },
+        "lisa_pathfinder": {
+          "name": "LISA Pathfinder (Orbital Drag-Free)",
+          "nyquist_freq_hz": null,
+          "above_nyquist": false,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 9.128709291752769e-16,
+          "snr_linear": 43993.69986841971,
+          "snr_db": 46.43390487661548,
+          "capacity_bits_per_min": 7.712521054671037,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 0.00542951156748614,
+          "tau_for_6db_min": 9.049185945810234e-05,
+          "tau_for_6db_hr": 1.508197657635039e-06
+        }
+      },
+      "pods": {
+        "single_10mk": {
+          "label": "Single Cryo Mechanical Pod (1 g, 10 mK, Q=1e6)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 2.13239276748987e-10,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.946599367025118e-11,
+          "snr_linear": 9.675113889607933e-05,
+          "snr_db": -40.143439140261414,
+          "capacity_bits_per_min": 6.978781817184965e-05,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 2468852.6156644323,
+          "tau_for_6db_min": 41147.5435944072,
+          "tau_for_6db_hr": 685.7923932401201,
+          "noise_asd_breakdown": {
+            "thermal": 5.890627644376171e-14,
+            "sql": 2.885578853031468e-18,
+            "readout": 0.0,
+            "seismic_raw": 1e-08,
+            "seismic_isolated": 2.111184162466213e-10,
+            "ggn": 3e-11,
+            "total": 2.13239276748987e-10
+          }
+        },
+        "single_02mk": {
+          "label": "Single Sub-mK Cryo Pod (1 g, 0.2 mK, Q=1e6)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 2.1323926877543134e-10,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.946599294236846e-11,
+          "snr_linear": 9.675114613161914e-05,
+          "snr_db": -40.143438815474035,
+          "capacity_bits_per_min": 6.978782339068752e-05,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 2468852.431031154,
+          "tau_for_6db_min": 41147.5405171859,
+          "tau_for_6db_hr": 685.7923419530983,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 2.885578853031468e-18,
+            "readout": 0.0,
+            "seismic_raw": 1e-08,
+            "seismic_isolated": 2.111184162466213e-10,
+            "ggn": 3e-11,
+            "total": 2.1323926877543136e-10
+          }
+        },
+        "grad_02mk_cmrr100": {
+          "label": "Dual-Sensor Gradiometer (0.2 mK, dx=2 m, CMRR=100)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 7.869417847320328e-14,
+          "g_rms_m_s2": 2.7822593619153235e-14,
+          "total_noise_asd_m_s2_rt_hz": 2.132425231008346e-12,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.946629002027393e-13,
+          "snr_linear": 0.020428140959033825,
+          "snr_db": -16.89771154070886,
+          "capacity_bits_per_min": 0.014587295334150539,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 11692.904548246066,
+          "tau_for_6db_min": 194.88174247076776,
+          "tau_for_6db_hr": 3.248029041179463,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 2.885578853031468e-18,
+            "readout": 0.0,
+            "seismic_raw": 1e-08,
+            "seismic_isolated": 2.111184162466213e-10,
+            "ggn": 3e-11,
+            "total": 2.132425231008346e-12
+          }
+        },
+        "grad_02mk_cmrr1000": {
+          "label": "Dual-Sensor Gradiometer (0.2 mK, dx=2 m, CMRR=1000)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 7.869417847320328e-14,
+          "g_rms_m_s2": 2.7822593619153235e-14,
+          "total_noise_asd_m_s2_rt_hz": 2.1356447193134333e-13,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.9495679793079273e-14,
+          "snr_linear": 2.036659646382189,
+          "snr_db": 3.08918458529734,
+          "capacity_bits_per_min": 0.8012426090118157,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 117.28238577142913,
+          "tau_for_6db_min": 1.9547064295238188,
+          "tau_for_6db_hr": 0.03257844049206365,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 2.885578853031468e-18,
+            "readout": 0.0,
+            "seismic_raw": 1e-08,
+            "seismic_isolated": 2.111184162466213e-10,
+            "ggn": 3e-11,
+            "total": 2.1356447193134333e-13
+          }
+        },
+        "orbital_02mk": {
+          "label": "Zero-G Orbital Drag-Free Pod (1 g, 0.2 mK)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 1.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 8.330606005324152e-15,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 7.604768044673401e-16,
+          "snr_linear": 63392.41507866123,
+          "snr_db": 48.020372975261395,
+          "capacity_bits_per_min": 7.976022684667273,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 0.003768026538122908,
+          "tau_for_6db_min": 6.280044230204847e-05,
+          "tau_for_6db_hr": 1.0466740383674744e-06,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 2.885578853031468e-18,
+            "readout": 0.0,
+            "seismic_raw": 0.0,
+            "seismic_isolated": 0.0,
+            "ggn": 0.0,
+            "total": 8.330606005324152e-15
+          }
+        }
+      }
+    },
+    "3.0_hz": {
+      "carrier_freq_hz": 3.0,
+      "dipole_delta_g_50m_m_s2": 9.659227768669793e-12,
+      "quadrupole_delta_g_50m_m_s2": 5.41563784291501e-13,
+      "quadrupole_to_dipole_ratio_50m": 0.05606698560811365,
+      "baselines": {
+        "exail_aqg": {
+          "name": "Exail AQG (Commercial Cold-Atom)",
+          "nyquist_freq_hz": 0.925,
+          "above_nyquist": true,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 5.000000000111111e-07,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 4.564354645977814e-08,
+          "snr_linear": 1.7597479946585777e-11,
+          "snr_db": -107.54549521029793,
+          "capacity_bits_per_min": 1.2693897863905302e-11,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 13573778919318.633,
+          "tau_for_6db_min": 226229648655.31055,
+          "tau_for_6db_hr": 3770494144.2551756
+        },
+        "lab_cold_atom": {
+          "name": "Lab Cold-Atom Gravimeter",
+          "nyquist_freq_hz": 1.0,
+          "above_nyquist": true,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1.0000000555555541e-08,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 9.128709798903271e-10,
+          "snr_linear": 4.3993694980231385e-08,
+          "snr_db": -73.56609560593392,
+          "capacity_bits_per_min": 3.173474203992231e-08,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 5429512170.765204,
+          "tau_for_6db_min": 90491869.51275341,
+          "tau_for_6db_hr": 1508197.8252125569
+        },
+        "gwr_iosg": {
+          "name": "GWR iOSG (Superconducting)",
+          "nyquist_freq_hz": null,
+          "above_nyquist": false,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 5.500101009173477e-10,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 5.0208823188020705e-11,
+          "snr_linear": 1.4542837685145725e-05,
+          "snr_db": -48.37350843081065,
+          "capacity_bits_per_min": 1.0490363624806536e-05,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 16424875.770708624,
+          "tau_for_6db_min": 273747.9295118104,
+          "tau_for_6db_hr": 4562.465491863507
+        },
+        "lisa_pathfinder": {
+          "name": "LISA Pathfinder (Orbital Drag-Free)",
+          "nyquist_freq_hz": null,
+          "above_nyquist": false,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 9.128709291752769e-16,
+          "snr_linear": 43993.69986841971,
+          "snr_db": 46.43390487661548,
+          "capacity_bits_per_min": 7.712521054671037,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 0.00542951156748614,
+          "tau_for_6db_min": 9.049185945810234e-05,
+          "tau_for_6db_hr": 1.508197657635039e-06
+        }
+      },
+      "pods": {
+        "single_10mk": {
+          "label": "Single Cryo Mechanical Pod (1 g, 10 mK, Q=1e6)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 3.3340162690423373e-12,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 3.043526529406168e-13,
+          "snr_linear": 0.39578110637213326,
+          "snr_db": -4.0254494179757465,
+          "capacity_bits_per_min": 0.240536354186192,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 603.5262888661142,
+          "tau_for_6db_min": 10.058771481101903,
+          "tau_for_6db_hr": 0.1676461913516984,
+          "noise_asd_breakdown": {
+            "thermal": 5.890627644376171e-14,
+            "sql": 8.161649498508491e-15,
+            "readout": 0.0,
+            "seismic_raw": 2.675805205867436e-09,
+            "seismic_isolated": 3.18874458192009e-14,
+            "ggn": 3.333333333333333e-12,
+            "total": 3.3340162690423373e-12
+          }
+        },
+        "single_02mk": {
+          "label": "Single Sub-mK Cryo Pod (1 g, 0.2 mK, Q=1e6)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 3.3335062519549306e-12,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 3.043060949633692e-13,
+          "snr_linear": 0.3959022224304202,
+          "snr_db": -4.02412060292355,
+          "capacity_bits_per_min": 0.24059894493026732,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 603.3416555878988,
+          "tau_for_6db_min": 10.055694259798313,
+          "tau_for_6db_hr": 0.1675949043299719,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 8.161649498508491e-15,
+            "readout": 0.0,
+            "seismic_raw": 2.675805205867436e-09,
+            "seismic_isolated": 3.18874458192009e-14,
+            "ggn": 3.333333333333333e-12,
+            "total": 3.3335062519549306e-12
+          }
+        },
+        "grad_02mk_cmrr100": {
+          "label": "Dual-Sensor Gradiometer (0.2 mK, dx=2 m, CMRR=100)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 7.869417847320328e-14,
+          "g_rms_m_s2": 2.7822593619153235e-14,
+          "total_noise_asd_m_s2_rt_hz": 3.719187832421161e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 3.395138452359689e-15,
+          "snr_linear": 67.15529267791102,
+          "snr_db": 18.270802461965495,
+          "capacity_bits_per_min": 3.0453768952082796,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 3.5568946661841663,
+          "tau_for_6db_min": 0.0592815777697361,
+          "tau_for_6db_hr": 0.0009880262961622685,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 8.161649498508491e-15,
+            "readout": 0.0,
+            "seismic_raw": 2.675805205867436e-09,
+            "seismic_isolated": 3.18874458192009e-14,
+            "ggn": 3.333333333333333e-12,
+            "total": 3.719187832421161e-14
+          }
+        },
+        "grad_02mk_cmrr1000": {
+          "label": "Dual-Sensor Gradiometer (0.2 mK, dx=2 m, CMRR=1000)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 7.869417847320328e-14,
+          "g_rms_m_s2": 2.7822593619153235e-14,
+          "total_noise_asd_m_s2_rt_hz": 1.6826620253992624e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.536053246614178e-15,
+          "snr_linear": 328.08221146407675,
+          "snr_db": 25.15982683685575,
+          "capacity_bits_per_min": 4.18115211673872,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 0.7280623392111361,
+          "tau_for_6db_min": 0.012134372320185601,
+          "tau_for_6db_hr": 0.00020223953866976003,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 8.161649498508491e-15,
+            "readout": 0.0,
+            "seismic_raw": 2.675805205867436e-09,
+            "seismic_isolated": 3.18874458192009e-14,
+            "ggn": 3.333333333333333e-12,
+            "total": 1.6826620253992624e-14
+          }
+        },
+        "orbital_02mk": {
+          "label": "Zero-G Orbital Drag-Free Pod (1 g, 0.2 mK)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 3.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1.1662397293261855e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.0646263453511182e-15,
+          "snr_linear": 32345.571096133554,
+          "snr_db": 45.09814823484233,
+          "capacity_bits_per_min": 7.490662583367525,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 0.007384760702544873,
+          "tau_for_6db_min": 0.00012307934504241454,
+          "tau_for_6db_hr": 2.051322417373576e-06,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 8.161649498508491e-15,
+            "readout": 0.0,
+            "seismic_raw": 0.0,
+            "seismic_isolated": 0.0,
+            "ggn": 0.0,
+            "total": 1.1662397293261855e-14
+          }
+        }
+      }
+    },
+    "5.0_hz": {
+      "carrier_freq_hz": 5.0,
+      "dipole_delta_g_50m_m_s2": 9.659227768669793e-12,
+      "quadrupole_delta_g_50m_m_s2": 5.41563784291501e-13,
+      "quadrupole_to_dipole_ratio_50m": 0.05606698560811365,
+      "baselines": {
+        "exail_aqg": {
+          "name": "Exail AQG (Commercial Cold-Atom)",
+          "nyquist_freq_hz": 0.925,
+          "above_nyquist": true,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 5.0000000000144e-07,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 4.5643546458895295e-08,
+          "snr_linear": 1.7597479947266524e-11,
+          "snr_db": -107.54549521012991,
+          "capacity_bits_per_min": 1.2693897863905302e-11,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 13573778918793.537,
+          "tau_for_6db_min": 226229648646.55896,
+          "tau_for_6db_hr": 3770494144.109316
+        },
+        "lab_cold_atom": {
+          "name": "Lab Cold-Atom Gravimeter",
+          "nyquist_freq_hz": 1.0,
+          "above_nyquist": true,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1.0000000072e-08,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 9.128709357479476e-10,
+          "snr_linear": 4.3993699234910437e-08,
+          "snr_db": -73.56609518592293,
+          "capacity_bits_per_min": 3.173474508317735e-08,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 5429511645.671106,
+          "tau_for_6db_min": 90491860.76118511,
+          "tau_for_6db_hr": 1508197.679353085
+        },
+        "gwr_iosg": {
+          "name": "GWR iOSG (Superconducting)",
+          "nyquist_freq_hz": null,
+          "above_nyquist": false,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 5.500013090893512e-10,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 5.020802060760146e-11,
+          "snr_linear": 1.4543302626400628e-05,
+          "snr_db": -48.37336958707321,
+          "capacity_bits_per_min": 1.049069900410845e-05,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 16424350.676612146,
+          "tau_for_6db_min": 273739.1779435358,
+          "tau_for_6db_hr": 4562.319632392263
+        },
+        "lisa_pathfinder": {
+          "name": "LISA Pathfinder (Orbital Drag-Free)",
+          "nyquist_freq_hz": null,
+          "above_nyquist": false,
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 9.128709291752769e-16,
+          "snr_linear": 43993.69986841971,
+          "snr_db": 46.43390487661548,
+          "capacity_bits_per_min": 7.712521054671037,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 0.00542951156748614,
+          "tau_for_6db_min": 9.049185945810234e-05,
+          "tau_for_6db_hr": 1.508197657635039e-06
+        }
+      },
+      "pods": {
+        "single_10mk": {
+          "label": "Single Cryo Mechanical Pod (1 g, 10 mK, Q=1e6)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1.201529049074867e-12,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.0968409394600607e-13,
+          "snr_linear": 3.047347193052937,
+          "snr_db": 4.839219374642521,
+          "capacity_bits_per_min": 1.0084883064175603,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 78.38434126463807,
+          "tau_for_6db_min": 1.3064056877439678,
+          "tau_for_6db_hr": 0.02177342812906613,
+          "noise_asd_breakdown": {
+            "thermal": 5.890627644376171e-14,
+            "sql": 1.413639160498541e-14,
+            "readout": 0.0,
+            "seismic_raw": 1.4495593273553911e-09,
+            "seismic_isolated": 1.5062531912197107e-15,
+            "ggn": 1.2e-12,
+            "total": 1.201529049074867e-12
+          }
+        },
+        "single_02mk": {
+          "label": "Single Sub-mK Cryo Pod (1 g, 0.2 mK, Q=1e6)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1.200113121899088e-12,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.0955483807034626e-13,
+          "snr_linear": 3.054542126596831,
+          "snr_db": 4.849461190644876,
+          "capacity_bits_per_min": 1.0097695011194996,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 78.19970798642255,
+          "tau_for_6db_min": 1.303328466440376,
+          "tau_for_6db_hr": 0.0217221411073396,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 1.413639160498541e-14,
+            "readout": 0.0,
+            "seismic_raw": 1.4495593273553911e-09,
+            "seismic_isolated": 1.5062531912197107e-15,
+            "ggn": 1.2e-12,
+            "total": 1.200113121899088e-12
+          }
+        },
+        "grad_02mk_cmrr100": {
+          "label": "Dual-Sensor Gradiometer (0.2 mK, dx=2 m, CMRR=100)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 7.869417847320328e-14,
+          "g_rms_m_s2": 2.7822593619153235e-14,
+          "total_noise_asd_m_s2_rt_hz": 2.612419067220316e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 2.38480142128862e-15,
+          "snr_linear": 136.11023416389892,
+          "snr_db": 21.338907811460764,
+          "capacity_bits_per_min": 3.5495962251813644,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 1.7549327117053282,
+          "tau_for_6db_min": 0.029248878528422135,
+          "tau_for_6db_hr": 0.0004874813088070356,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 1.413639160498541e-14,
+            "readout": 0.0,
+            "seismic_raw": 1.4495593273553911e-09,
+            "seismic_isolated": 1.5062531912197107e-15,
+            "ggn": 1.2e-12,
+            "total": 2.612419067220316e-14
+          }
+        },
+        "grad_02mk_cmrr1000": {
+          "label": "Dual-Sensor Gradiometer (0.2 mK, dx=2 m, CMRR=1000)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 7.869417847320328e-14,
+          "g_rms_m_s2": 2.7822593619153235e-14,
+          "total_noise_asd_m_s2_rt_hz": 2.3236030505801926e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 2.1211496758176482e-15,
+          "snr_linear": 172.04917519553717,
+          "snr_db": 22.356525949523835,
+          "capacity_bits_per_min": 3.717519127487803,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 1.388349011616153,
+          "tau_for_6db_min": 0.02313915019360255,
+          "tau_for_6db_hr": 0.00038565250322670916,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 1.413639160498541e-14,
+            "readout": 0.0,
+            "seismic_raw": 1.4495593273553911e-09,
+            "seismic_isolated": 1.5062531912197107e-15,
+            "ggn": 1.2e-12,
+            "total": 2.3236030505801926e-14
+          }
+        },
+        "orbital_02mk": {
+          "label": "Zero-G Orbital Drag-Free Pod (1 g, 0.2 mK)",
+          "distance_m": 50.0,
+          "carrier_freq_hz": 5.0,
+          "delta_g_peak_to_peak_m_s2": 5.41563784291501e-13,
+          "g_rms_m_s2": 1.914717121587845e-13,
+          "total_noise_asd_m_s2_rt_hz": 1.6408429409875874e-14,
+          "bandwidth_hz": 0.008333333333333333,
+          "sigma_noise_m_s2": 1.4978778201700328e-15,
+          "snr_linear": 16340.165901402816,
+          "snr_db": 42.1325646160264,
+          "capacity_bits_per_min": 6.9981116496978535,
+          "integration_time_s": 60.0,
+          "tau_for_6db_s": 0.014618229935571929,
+          "tau_for_6db_min": 0.00024363716559286548,
+          "tau_for_6db_hr": 4.060619426547758e-06,
+          "noise_asd_breakdown": {
+            "thermal": 8.330605505566658e-15,
+            "sql": 1.413639160498541e-14,
+            "readout": 0.0,
+            "seismic_raw": 0.0,
+            "seismic_isolated": 0.0,
+            "ggn": 0.0,
+            "total": 1.6408429409875874e-14
+          }
+        }
+      }
+    }
+  },
+  "distance_checkpoints_3hz_60s": [
+    {
+      "distance_m": 10.0,
+      "quadrupole_delta_g_m_s2": 3.5538276144037845e-10,
+      "single_02mk_snr_db": 52.316814263977264,
+      "grad_cmrr100_snr_db": 85.78305553885556,
+      "orbital_02mk_snr_db": 101.43908310174312,
+      "gwr_iosg_snr_db": 7.967426436090149,
+      "exail_aqg_snr_db": -51.20456034339711
+    },
+    {
+      "distance_m": 25.0,
+      "quadrupole_delta_g_m_s2": 8.711740354602103e-12,
+      "single_02mk_snr_db": 20.104985574888744,
+      "grad_cmrr100_snr_db": 47.642960495200846,
+      "orbital_02mk_snr_db": 69.22725441265462,
+      "gwr_iosg_snr_db": -24.244402252998363,
+      "exail_aqg_snr_db": -83.41638903248563
+    },
+    {
+      "distance_m": 50.0,
+      "quadrupole_delta_g_m_s2": 5.41563784291501e-13,
+      "single_02mk_snr_db": -4.02412060292355,
+      "grad_cmrr100_snr_db": 18.270802461965495,
+      "orbital_02mk_snr_db": 45.09814823484233,
+      "gwr_iosg_snr_db": -48.37350843081065,
+      "exail_aqg_snr_db": -107.54549521029793
+    },
+    {
+      "distance_m": 100.0,
+      "quadrupole_delta_g_m_s2": 3.3803335919287763e-14,
+      "single_02mk_snr_db": -28.1179216645832,
+      "grad_cmrr100_snr_db": -11.433157236654974,
+      "orbital_02mk_snr_db": 21.00434717318267,
+      "gwr_iosg_snr_db": -72.4673094924703,
+      "exail_aqg_snr_db": -131.63929627195756
+    },
+    {
+      "distance_m": 200.0,
+      "quadrupole_delta_g_m_s2": 2.112019483555351e-15,
+      "single_02mk_snr_db": -52.203154483322976,
+      "grad_cmrr100_snr_db": -41.32796491992859,
+      "orbital_02mk_snr_db": -3.0808856455571094,
+      "gwr_iosg_snr_db": -96.55254231121008,
+      "exail_aqg_snr_db": -155.72452909069736
+    }
+  ],
+  "rotor_mechanics_sweep": [
+    {
+      "carrier_freq_hz": 0.5,
+      "mech_freq_hz": 0.25,
+      "rpm": 15.0,
+      "tip_speed_m_s": 3.9269908169872414,
+      "centrifugal_force_kn": 5.551652475612764,
+      "tensile_stress_mpa": 0.5551652475612763,
+      "rotational_energy_mj": 0.013879131189031911,
+      "exceeds_a36_steel_yield": false,
+      "exceeds_ti6al4v_yield": false,
+      "exceeds_cfrp_limit": false,
+      "ggn_asd_m_s2_rt_hz": 1.2e-10
+    },
+    {
+      "carrier_freq_hz": 1.0,
+      "mech_freq_hz": 0.5,
+      "rpm": 30.0,
+      "tip_speed_m_s": 7.853981633974483,
+      "centrifugal_force_kn": 22.206609902451056,
+      "tensile_stress_mpa": 2.220660990245105,
+      "rotational_energy_mj": 0.055516524756127644,
+      "exceeds_a36_steel_yield": false,
+      "exceeds_ti6al4v_yield": false,
+      "exceeds_cfrp_limit": false,
+      "ggn_asd_m_s2_rt_hz": 3e-11
+    },
+    {
+      "carrier_freq_hz": 2.0,
+      "mech_freq_hz": 1.0,
+      "rpm": 60.0,
+      "tip_speed_m_s": 15.707963267948966,
+      "centrifugal_force_kn": 88.82643960980423,
+      "tensile_stress_mpa": 8.88264396098042,
+      "rotational_energy_mj": 0.22206609902451058,
+      "exceeds_a36_steel_yield": false,
+      "exceeds_ti6al4v_yield": false,
+      "exceeds_cfrp_limit": false,
+      "ggn_asd_m_s2_rt_hz": 7.5e-12
+    },
+    {
+      "carrier_freq_hz": 3.0,
+      "mech_freq_hz": 1.5,
+      "rpm": 90.0,
+      "tip_speed_m_s": 23.561944901923447,
+      "centrifugal_force_kn": 199.8594891220595,
+      "tensile_stress_mpa": 19.98594891220595,
+      "rotational_energy_mj": 0.49964872280514877,
+      "exceeds_a36_steel_yield": false,
+      "exceeds_ti6al4v_yield": false,
+      "exceeds_cfrp_limit": false,
+      "ggn_asd_m_s2_rt_hz": 3.333333333333333e-12
+    },
+    {
+      "carrier_freq_hz": 5.0,
+      "mech_freq_hz": 2.5,
+      "rpm": 150.0,
+      "tip_speed_m_s": 39.269908169872416,
+      "centrifugal_force_kn": 555.1652475612764,
+      "tensile_stress_mpa": 55.51652475612764,
+      "rotational_energy_mj": 1.387913118903191,
+      "exceeds_a36_steel_yield": false,
+      "exceeds_ti6al4v_yield": false,
+      "exceeds_cfrp_limit": false,
+      "ggn_asd_m_s2_rt_hz": 1.2e-12
+    },
+    {
+      "carrier_freq_hz": 8.0,
+      "mech_freq_hz": 4.0,
+      "rpm": 240.0,
+      "tip_speed_m_s": 62.83185307179586,
+      "centrifugal_force_kn": 1421.2230337568676,
+      "tensile_stress_mpa": 142.12230337568673,
+      "rotational_energy_mj": 3.5530575843921692,
+      "exceeds_a36_steel_yield": false,
+      "exceeds_ti6al4v_yield": false,
+      "exceeds_cfrp_limit": false,
+      "ggn_asd_m_s2_rt_hz": 4.6875e-13
+    },
+    {
+      "carrier_freq_hz": 10.0,
+      "mech_freq_hz": 5.0,
+      "rpm": 300.0,
+      "tip_speed_m_s": 78.53981633974483,
+      "centrifugal_force_kn": 2220.6609902451055,
+      "tensile_stress_mpa": 222.06609902451055,
+      "rotational_energy_mj": 5.551652475612764,
+      "exceeds_a36_steel_yield": false,
+      "exceeds_ti6al4v_yield": false,
+      "exceeds_cfrp_limit": false,
+      "ggn_asd_m_s2_rt_hz": 3e-13
+    }
+  ],
+  "mass_mismatch_crossover": {
+    "1.0_hz": {
+      "10_mK": {
+        "exail_aqg": {
+          "target_asd_m_s2_rt_hz": 5e-07,
+          "min_mass_tuned_f0_kg": 1.3879797651181762e-17,
+          "min_mass_fixed_1hz_kg": 1.3879797651181762e-17
+        },
+        "lab_cold_atom": {
+          "target_asd_m_s2_rt_hz": 1e-08,
+          "min_mass_tuned_f0_kg": 3.46994941279544e-14,
+          "min_mass_fixed_1hz_kg": 3.46994941279544e-14
+        },
+        "gwr_iosg": {
+          "target_asd_m_s2_rt_hz": 5.5e-10,
+          "min_mass_tuned_f0_kg": 1.1470907149736994e-11,
+          "min_mass_fixed_1hz_kg": 1.1470907149736994e-11
+        },
+        "terrestrial_ggn": {
+          "target_asd_m_s2_rt_hz": 3e-11,
+          "min_mass_tuned_f0_kg": 3.85549934755049e-09,
+          "min_mass_fixed_1hz_kg": 3.85549934755049e-09
+        }
+      },
+      "0.2_mK": {
+        "exail_aqg": {
+          "target_asd_m_s2_rt_hz": 5e-07,
+          "min_mass_tuned_f0_kg": 2.7759598566377134e-19,
+          "min_mass_fixed_1hz_kg": 2.7759598566377134e-19
+        },
+        "lab_cold_atom": {
+          "target_asd_m_s2_rt_hz": 1e-08,
+          "min_mass_tuned_f0_kg": 6.939899641594283e-16,
+          "min_mass_fixed_1hz_kg": 6.939899641594283e-16
+        },
+        "gwr_iosg": {
+          "target_asd_m_s2_rt_hz": 5.5e-10,
+          "min_mass_tuned_f0_kg": 2.29418169970059e-13,
+          "min_mass_fixed_1hz_kg": 2.29418169970059e-13
+        },
+        "terrestrial_ggn": {
+          "target_asd_m_s2_rt_hz": 3e-11,
+          "min_mass_tuned_f0_kg": 7.710999601771427e-11,
+          "min_mass_fixed_1hz_kg": 7.710999601771427e-11
+        }
+      }
+    },
+    "3.0_hz": {
+      "10_mK": {
+        "exail_aqg": {
+          "target_asd_m_s2_rt_hz": 5e-07,
+          "min_mass_tuned_f0_kg": 4.163939315338286e-17,
+          "min_mass_fixed_1hz_kg": 1.4146247708021518e-17
+        },
+        "lab_cold_atom": {
+          "target_asd_m_s2_rt_hz": 1e-08,
+          "min_mass_tuned_f0_kg": 1.0409848288345713e-13,
+          "min_mass_fixed_1hz_kg": 3.536561927005379e-14
+        },
+        "gwr_iosg": {
+          "target_asd_m_s2_rt_hz": 5.5e-10,
+          "min_mass_tuned_f0_kg": 3.4412721614365996e-11,
+          "min_mass_fixed_1hz_kg": 1.1691113808282246e-11
+        },
+        "terrestrial_ggn": {
+          "target_asd_m_s2_rt_hz": 3.333333333333333e-12,
+          "min_mass_tuned_f0_kg": 9.368863459511143e-07,
+          "min_mass_fixed_1hz_kg": 3.1829057343048415e-07
+        }
+      },
+      "0.2_mK": {
+        "exail_aqg": {
+          "target_asd_m_s2_rt_hz": 5e-07,
+          "min_mass_tuned_f0_kg": 8.327881568288815e-19,
+          "min_mass_fixed_1hz_kg": 5.440460425035256e-19
+        },
+        "lab_cold_atom": {
+          "target_asd_m_s2_rt_hz": 1e-08,
+          "min_mass_tuned_f0_kg": 2.0819703920722036e-15,
+          "min_mass_fixed_1hz_kg": 1.360115106258814e-15
+        },
+        "gwr_iosg": {
+          "target_asd_m_s2_rt_hz": 5.5e-10,
+          "min_mass_tuned_f0_kg": 6.882546750651914e-13,
+          "min_mass_fixed_1hz_kg": 4.4962482851531047e-13
+        },
+        "terrestrial_ggn": {
+          "target_asd_m_s2_rt_hz": 3.333333333333333e-12,
+          "min_mass_tuned_f0_kg": 1.8737733528649835e-08,
+          "min_mass_fixed_1hz_kg": 1.2241035956329327e-08
+        }
+      }
+    }
+  },
+  "array_scaling_50m_3hz_60s": {
+    "N_1": {
+      "classical_snr_db": -4.02412060292355,
+      "classical_capacity_bpm": 0.24059894493026732,
+      "heisenberg_snr_db": -4.02412060292355,
+      "heisenberg_capacity_bpm": 0.24059894493026732
+    },
+    "N_10": {
+      "classical_snr_db": 5.975879397076451,
+      "classical_capacity_bpm": 1.1550278454667395,
+      "heisenberg_snr_db": 15.975879397076449,
+      "heisenberg_capacity_bpm": 2.67153016705568
+    },
+    "N_100": {
+      "classical_snr_db": 15.975879397076449,
+      "classical_capacity_bpm": 2.67153016705568,
+      "heisenberg_snr_db": 35.97587939707645,
+      "heisenberg_capacity_bpm": 5.97564640581726
+    }
+  },
+  "stage2_time_crystal": {
+    "superfluid_he3_check": {
+      "0.2_mK_is_superfluid_0bar": true,
+      "10_mK_is_superfluid_0bar": false
+    },
+    "surface_wave_50m_check": {
+      "mode_freq_hz": 12.760486983988422,
+      "wavenumber_m_inv": 613.727927113553,
+      "gravity_fraction": 0.9322351666841886,
+      "df_dg_hz_per_m_s2": 0.6065157169109668,
+      "delta_f_hz": 3.2846694688257596e-13,
+      "fractional_freq_shift": 2.5740941336700476e-14
+    },
+    "coupling_sweep_3hz": [
+      {
+        "coupling_hz_per_m": 100000.0,
+        "broadband_f0_1hz": {
+          "imprecision_asd": 1.1994545585248796e-07,
+          "backaction_asd": 8.780961746633755e-21,
+          "total_readout_asd": 1.1994545585248796e-07,
+          "sql_asd_ratio": 14696227.26072806,
+          "grad100_total_asd": 1.696284904116155e-07,
+          "grad100_snr_db_50m_60s": -114.9102112339863,
+          "grad100_capacity_bpm": 2.3287308969444954e-12,
+          "grad100_tau_6db_s": 73989888657704.6
+        },
+        "resonant_f0_3hz": {
+          "imprecision_asd": 1.3493863783403948e-13,
+          "backaction_asd": 8.780961746633755e-21,
+          "total_readout_asd": 1.3493863783403978e-13,
+          "sql_asd_ratio": 15587.7029308786,
+          "grad100_total_asd": 1.947934256631362e-13,
+          "grad100_snr_db_50m_60s": 3.8882788046231935,
+          "grad100_capacity_bpm": 0.892899305949895,
+          "grad100_tau_6db_s": 97.57158724319474
+        }
+      },
+      {
+        "coupling_hz_per_m": 1000000.0,
+        "broadband_f0_1hz": {
+          "imprecision_asd": 1.1994545585248795e-08,
+          "backaction_asd": 8.780961746633757e-20,
+          "total_readout_asd": 1.1994545585248795e-08,
+          "sql_asd_ratio": 1469622.7260728057,
+          "grad100_total_asd": 1.6962849041198024e-08,
+          "grad100_snr_db_50m_60s": -94.91021123400499,
+          "grad100_capacity_bpm": 2.328753320557881e-10,
+          "grad100_tau_6db_s": 739898886580.2279
+        },
+        "resonant_f0_3hz": {
+          "imprecision_asd": 1.3493863783403947e-14,
+          "backaction_asd": 8.780961746633757e-20,
+          "total_readout_asd": 1.3493863783689652e-14,
+          "sql_asd_ratio": 1558.7702931208603,
+          "grad100_total_asd": 4.349454494753343e-14,
+          "grad100_snr_db_50m_60s": 16.91106887924189,
+          "grad100_capacity_bpm": 2.823410688744468,
+          "grad100_tau_6db_s": 4.86456893916773
+        }
+      },
+      {
+        "coupling_hz_per_m": 10000000.0,
+        "broadband_f0_1hz": {
+          "imprecision_asd": 1.1994545585248796e-09,
+          "backaction_asd": 8.780961746633755e-19,
+          "total_readout_asd": 1.1994545585248796e-09,
+          "sql_asd_ratio": 146962.27260728058,
+          "grad100_total_asd": 1.6962849044845735e-09,
+          "grad100_snr_db_50m_60s": -74.91021123587281,
+          "grad100_capacity_bpm": 2.3287529149497363e-08,
+          "grad100_tau_6db_s": 7398988868.984453
+        },
+        "resonant_f0_3hz": {
+          "imprecision_asd": 1.349386378340395e-15,
+          "backaction_asd": 8.780961746633755e-19,
+          "total_readout_asd": 1.3493866640453726e-15,
+          "sql_asd_ratio": 155.87706231255976,
+          "grad100_total_asd": 3.9131169281094457e-14,
+          "grad100_snr_db_50m_60s": 17.829308203484754,
+          "grad100_capacity_bpm": 2.9731779220330408,
+          "grad100_tau_6db_s": 3.93749876005283
+        }
+      },
+      {
+        "coupling_hz_per_m": 100000000.0,
+        "broadband_f0_1hz": {
+          "imprecision_asd": 1.1994545585248795e-10,
+          "backaction_asd": 8.780961746633757e-18,
+          "total_readout_asd": 1.1994545585248826e-10,
+          "sql_asd_ratio": 14696.227260728096,
+          "grad100_total_asd": 1.696284940961665e-10,
+          "grad100_snr_db_50m_60s": -54.910211422655095,
+          "grad100_capacity_bpm": 2.328749099687969e-06,
+          "grad100_tau_6db_s": 73989891.87201749
+        },
+        "resonant_f0_3hz": {
+          "imprecision_asd": 1.3493863783403946e-16,
+          "backaction_asd": 8.780961746633757e-18,
+          "total_readout_asd": 1.3522404101971629e-16,
+          "sql_asd_ratio": 15.620671842861567,
+          "grad100_total_asd": 3.9085077608340535e-14,
+          "grad100_snr_db_50m_60s": 17.83954513622026,
+          "grad100_capacity_bpm": 2.974850697776403,
+          "grad100_tau_6db_s": 3.9282284507987795
+        }
+      },
+      {
+        "coupling_hz_per_m": 1000000000.0,
+        "broadband_f0_1hz": {
+          "imprecision_asd": 1.1994545585248795e-11,
+          "backaction_asd": 8.780961746633757e-17,
+          "total_readout_asd": 1.1994545585570215e-11,
+          "sql_asd_ratio": 1469.6227261121871,
+          "grad100_total_asd": 1.6962885887118737e-11,
+          "grad100_snr_db_50m_60s": -34.910230101074575,
+          "grad100_capacity_bpm": 0.0002328367027213702,
+          "grad100_tau_6db_s": 739902.1009323988
+        },
+        "resonant_f0_3hz": {
+          "imprecision_asd": 1.3493863783403947e-17,
+          "backaction_asd": 8.780961746633757e-17,
+          "total_readout_asd": 8.884038090524825e-17,
+          "sql_asd_ratio": 10.262571847807505,
+          "grad100_total_asd": 3.9084811702169195e-14,
+          "grad100_snr_db_50m_60s": 17.83960422883709,
+          "grad100_capacity_bpm": 2.97486035404707,
+          "grad100_tau_6db_s": 3.928175001416137
+        }
+      }
+    ],
+    "optimal_coupling_benchmarks": {
+      "eta_0.001": {
+        "broadband_f0_1hz": {
+          "optimal_coupling_hz_per_m": 369590548957.1427,
+          "min_readout_asd": 4.5896327947304127e-14,
+          "sql_asd_ratio": 5.623413251903491
+        },
+        "resonant_f0_3hz": {
+          "optimal_coupling_hz_per_m": 392009975.14506763,
+          "min_readout_asd": 4.868040708464889e-17,
+          "sql_asd_ratio": 5.62341325190349
+        }
+      },
+      "eta_0.1": {
+        "broadband_f0_1hz": {
+          "optimal_coupling_hz_per_m": 116874793637.65399,
+          "min_readout_asd": 1.4513693255152147e-14,
+          "sql_asd_ratio": 1.7782794100389228
+        },
+        "resonant_f0_3hz": {
+          "optimal_coupling_hz_per_m": 123964438.69644089,
+          "min_readout_asd": 1.539409638116877e-17,
+          "sql_asd_ratio": 1.7782794100389225
+        }
+      },
+      "eta_1": {
+        "broadband_f0_1hz": {
+          "optimal_coupling_hz_per_m": 65723526335.54693,
+          "min_readout_asd": 8.16164949850849e-15,
+          "sql_asd_ratio": 0.9999999999999999
+        },
+        "resonant_f0_3hz": {
+          "optimal_coupling_hz_per_m": 69710326.73303436,
+          "min_readout_asd": 8.656736559094403e-18,
+          "sql_asd_ratio": 1.0
+        }
+      }
+    },
+    "linewidth_sweep_3hz": [
+      {
+        "linewidth_hz": 0.01,
+        "broadband_f0_1hz": {
+          "readout_asd": 8.4521393689167e-09,
+          "grad100_total_asd": 1.1953130126641858e-08,
+          "grad100_snr_db_50m_60s": -91.86986823970591,
+          "grad100_capacity_bpm": 4.689837222332767e-10
+        },
+        "resonant_f0_3hz": {
+          "readout_asd": 9.508656790847144e-15,
+          "grad100_total_asd": 4.1333229108064015e-14,
+          "grad100_snr_db_50m_60s": 17.35377800236104,
+          "grad100_capacity_bpm": 2.8955464278300953
+        }
+      },
+      {
+        "linewidth_hz": 0.1,
+        "broadband_f0_1hz": {
+          "readout_asd": 2.673168634570147e-09,
+          "grad100_total_asd": 3.780431337684796e-09,
+          "grad100_snr_db_50m_60s": -81.87106238236888,
+          "grad100_capacity_bpm": 4.688547348938462e-09
+        },
+        "resonant_f0_3hz": {
+          "readout_asd": 3.0073147397013332e-15,
+          "grad100_total_asd": 3.931532276930603e-14,
+          "grad100_snr_db_50m_60s": 17.78852779963233,
+          "grad100_capacity_bpm": 2.966514797466521
+        }
+      },
+      {
+        "linewidth_hz": 0.5,
+        "broadband_f0_1hz": {
+          "readout_asd": 1.1994545585248796e-09,
+          "grad100_total_asd": 1.6962849044845735e-09,
+          "grad100_snr_db_50m_60s": -74.91021123587281,
+          "grad100_capacity_bpm": 2.3287529149497363e-08
+        },
+        "resonant_f0_3hz": {
+          "readout_asd": 1.3493866640453726e-15,
+          "grad100_total_asd": 3.9131169281094457e-14,
+          "grad100_snr_db_50m_60s": 17.829308203484754,
+          "grad100_capacity_bpm": 2.9731779220330408
+        }
+      },
+      {
+        "linewidth_hz": 2.0,
+        "broadband_f0_1hz": {
+          "readout_asd": 6.299843978289411e-10,
+          "grad100_total_asd": 8.909324801946542e-10,
+          "grad100_snr_db_50m_60s": -69.31713113175525,
+          "grad100_capacity_bpm": 8.441728965006933e-08
+        },
+        "resonant_f0_3hz": {
+          "readout_asd": 7.087344194319834e-16,
+          "grad100_total_asd": 3.909745937426163e-14,
+          "grad100_snr_db_50m_60s": 17.836793968060086,
+          "grad100_capacity_bpm": 2.974401134248223
+        }
+      },
+      {
+        "linewidth_hz": 10.0,
+        "broadband_f0_1hz": {
+          "readout_asd": 5.194984429479722e-10,
+          "grad100_total_asd": 7.346817444994438e-10,
+          "grad100_snr_db_50m_60s": -67.64222026203608,
+          "grad100_capacity_bpm": 1.24143069681224e-07
+        },
+        "resonant_f0_3hz": {
+          "readout_asd": 5.844392648534472e-16,
+          "grad100_total_asd": 3.909334801569275e-14,
+          "grad100_snr_db_50m_60s": 17.837707395303436,
+          "grad100_capacity_bpm": 2.974550395269051
+        }
+      }
+    ]
+  }
+}
